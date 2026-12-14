@@ -1,30 +1,29 @@
-# DocuGest · Functional System Analysis
+# DocuGest · Análisis funcional del sistema
 
-This repository contains the functional modeling and data flow analysis for DocuGest, a document management system designed to centralize corporate files, manage version control, and audit queries.
+Este repositorio recoge el modelado funcional y el análisis de flujo de datos de DocuGest, un sistema de gestión documental diseñado para centralizar archivos corporativos, controlar versiones y auditar consultas.
 
-## Repository Contents
+## Contenido del repositorio
 
-The project brings together editable diagram source files, documentation, and visualization tools:
+El proyecto agrupa tanto los ficheros fuente editables de los diagramas como la documentación:
 
-- **Data Flow Diagrams (DFD):** Hierarchical system modeling in `.drawio` / `.xml` format, structured from the context diagram down to process decomposition.
-- **Black-Box Diagram:** High-level representation of the system's global inputs and outputs.
-- **External Schemas:** Partial entity-relationship views associated with each subsystem and data store.
-- **Interactive Viewer:** Self-contained HTML web application (`dfd_zoom_interactivo.html`) that allows navigating through diagram detail levels via zoom.
-- **Project Report:** Technical document (`Practica2_DDSI.docx`) specifying data flows, data stores, and project tracking.
+* **Diagramas de flujo de datos (DFD):** Modelado jerárquico del sistema en formato `.drawio` / `.xml`, estructurado desde el diagrama de contexto hasta la descomposición por procesos.
+* **Diagrama de caja negra:** Representación de alto nivel con las entradas y salidas globales del sistema.
+* **Esquemas externos:** Vistas parciales de entidades y relaciones asociadas a cada subsistema y almacén de datos.
+* **Memoria de la práctica:** Documento técnico (`Practica2_DDSI.docx`) con la especificación de flujos, almacenes y seguimiento del trabajo.
 
-## Overall Model Architecture
+## Arquitectura general del modelo
 
-The analysis is structured top-down across three levels of abstraction:
+El análisis se organiza de forma descendente en tres niveles de abstracción:
 
-1. **Level 0 (Context Diagram):** Illustrates the interaction between the system as a central unit and the three main external entities (Administration, Personnel System, and User).
-2. **Level 1 (Subsystems):** Breaks down functionality into five core processes connected through five shared data stores:
-   - Identity and access management
-   - Repository and version control
-   - Review and approval
-   - Organization, categories, and search
-   - Auditing and statistics
-3. **Level 2 (Subprocesses):** Details the internal operations of each module based on the defined functional requirements.
+1. **Nivel 0 (Diagrama de contexto):** Muestra la interacción entre el sistema como unidad central y los tres agentes externos principales (Administración, Sistema de Personal y Usuario).
+2. **Nivel 1 (Subsistemas):** Descompone la funcionalidad en cinco procesos principales conectados a través de los dos almacenes de datos principales (`A1 Empleados` y `A2 Documentos`), que se desglosan en cinco almacenes (`A1`–`A5`) en el siguiente nivel:
+   * Gestión de identidad y accesos
+   * Repositorio y control de versiones
+   * Revisión y aprobación
+   * Organización, categorías y búsqueda
+   * Auditoría y estadísticas
+3. **Nivel 2 (Subprocesos):** Detalla las operaciones internas de cada módulo a partir de los requisitos funcionales definidos.
 
-## How to View and Edit the Files
+## Cómo visualizar y editar los archivos
 
-- **Editing diagrams:** The `.xml` and `.drawio` files can be opened and modified directly using the desktop app or the web version of [diagrams.net](https://app.diagrams.net/).
+* **Edición de diagramas:** Los ficheros `.xml` y `.drawio` pueden abrirse y modificarse directamente desde la aplicación de escritorio o la versión web de [diagrams.net](https://app.diagrams.net/).
