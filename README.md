@@ -1,29 +1,31 @@
-# DocuGest · Análisis funcional del sistema
+# DocuGest · System Functional Analysis
 
-Este repositorio recoge el modelado funcional y el análisis de flujo de datos de DocuGest, un sistema de gestión documental diseñado para centralizar archivos corporativos, controlar versiones y auditar consultas.
+This repository contains the functional modeling and data flow analysis of **DocuGest**, a document management system designed to centralize corporate files, manage document versions, and audit user access and queries.
 
-## Contenido del repositorio
+## Repository Contents
 
-El proyecto agrupa tanto los ficheros fuente editables de los diagramas como la documentación:
+The project includes both the editable source files for the diagrams and the accompanying technical documentation:
 
-* **Diagramas de flujo de datos (DFD):** Modelado jerárquico del sistema en formato `.drawio` / `.xml`, estructurado desde el diagrama de contexto hasta la descomposición por procesos.
-* **Diagrama de caja negra:** Representación de alto nivel con las entradas y salidas globales del sistema.
-* **Esquemas externos:** Vistas parciales de entidades y relaciones asociadas a cada subsistema y almacén de datos.
-* **Memoria de la práctica:** Documento técnico (`Practica2_DDSI.docx`) con la especificación de flujos, almacenes y seguimiento del trabajo.
+- **Data Flow Diagrams (DFDs):** Hierarchical system modeling in `.drawio` / `.xml` format, structured from the context diagram down to individual process decompositions.
+- **Black Box Diagram:** High-level representation of the system's overall inputs and outputs.
+- **External Schemas:** Partial views of entities and relationships associated with each subsystem and data store.
+- **Project Report:** Technical documentation (`Practica2_DDSI.docx`) covering data flows, data stores, and project progress tracking.
 
-## Arquitectura general del modelo
+## Overall Model Architecture
 
-El análisis se organiza de forma descendente en tres niveles de abstracción:
+The analysis follows a top-down approach and is structured into three levels of abstraction:
 
-1. **Nivel 0 (Diagrama de contexto):** Muestra la interacción entre el sistema como unidad central y los tres agentes externos principales (Administración, Sistema de Personal y Usuario).
-2. **Nivel 1 (Subsistemas):** Descompone la funcionalidad en cinco procesos principales conectados a través de los dos almacenes de datos principales (`A1 Empleados` y `A2 Documentos`), que se desglosan en cinco almacenes (`A1`–`A5`) en el siguiente nivel:
-   * Gestión de identidad y accesos
-   * Repositorio y control de versiones
-   * Revisión y aprobación
-   * Organización, categorías y búsqueda
-   * Auditoría y estadísticas
-3. **Nivel 2 (Subprocesos):** Detalla las operaciones internas de cada módulo a partir de los requisitos funcionales definidos.
+1. **Level 0 (Context Diagram):** Illustrates the interaction between the system as a central entity and its three main external actors: Administration, HR System, and User.
 
-## Cómo visualizar y editar los archivos
+2. **Level 1 (Subsystems):** Breaks down the system's functionality into five main processes connected through the two primary data stores (`A1 Employees` and `A2 Documents`), which are further decomposed into five data stores (`A1`–`A5`) at the next level:
+   - Identity and Access Management
+   - Document Repository and Version Control
+   - Review and Approval
+   - Organization, Categories, and Search
+   - Auditing and Statistics
 
-* **Edición de diagramas:** Los ficheros `.xml` y `.drawio` pueden abrirse y modificarse directamente desde la aplicación de escritorio o la versión web de [diagrams.net](https://app.diagrams.net/).
+3. **Level 2 (Subprocesses):** Provides a detailed breakdown of each module's internal operations based on the defined functional requirements.
+
+## Viewing and Editing Files
+
+- **Diagram Editing:** `.xml` and `.drawio` files can be opened and edited directly using the desktop application or the web version of [diagrams.net](https://app.diagrams.net/).
